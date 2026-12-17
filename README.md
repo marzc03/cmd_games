@@ -1,4 +1,4 @@
-*a small collection of simple command-line games*
+*a small collection of simple command-line games programmed in Python*
 
 # Features in All Games
 - Scorekeeping
